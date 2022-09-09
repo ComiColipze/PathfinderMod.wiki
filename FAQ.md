@@ -24,6 +24,11 @@ _Check the mod's files, and go to the Pawn directory. There you will find most o
 
 _Because they sound nicer, and are less generic than their former names. The azarketis (former gillmen) were also treated like this. But I'll exclude the gnolls and strix, though._
 
+
+* **Can I play this mod in the 1.2 to A17 versions?**
+
+_Check the mod's supported versions. That being said, it will not work for older versions._
+
 * **Can I suggest a feature?**
 
 _Sure thing! But don't be surprised if I decline your suggestion. Feedbacks are preferred to me, though._
