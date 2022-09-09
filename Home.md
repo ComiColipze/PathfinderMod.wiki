@@ -1,4 +1,4 @@
-# **Pathfinder - Races for Rimworld Wiki**
+# **PATHFINDER - RACES FOR RIMWORLD WIKI**
 
 ![](https://i.imgur.com/VjgEjIw.png)
 
