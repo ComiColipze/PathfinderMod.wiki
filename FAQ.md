@@ -12,6 +12,9 @@ _I'm planning to add the most known races from the first edition and all the anc
 
 _Like I said, they have their own story and traits, distinct from the Starfinder ones, and are canon to the Pathfinder Universe (at least the lashuntas were covered in the Inner Sea Races book). But I'll use the information from the Pathfinder for basis for the content, so don't be mad at me._
 
+* **Will you add unique abilities for the races?**
+
+_Yes, I will add them, but I don't know how to start. Pretty much, I'll add new abilities to the anadi and kitsune (since they're shapeshifters) and a flying mechanic similar to the jump pack for the strix. But don't be expect to this to be added._ 
 
 * **What are the confirmed races, then?**
 
