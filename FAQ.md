@@ -1,4 +1,4 @@
-This is the complete FAQ containing all the topics from the mod site, and some of the questions who were not written on its description for being too specific.
+This is the complete FAQ containing all the topics from the mod site, and some of the questions that were not written on the description for being too specific.
 
 * **Will you add all the races?**
 
@@ -22,7 +22,11 @@ _Check the mod's files, and go to the Pawn directory. There you will find most o
 
 * **Why the catfolk, fetchlings, lizardfolk, and ratfolk have different names?**
 
-_Because they sound nicer, and are less generic than their former names. The azarketis (former gillmen) were also treated like this._
+_Because they sound nicer, and are less generic than their former names. The azarketis (former gillmen) were also treated like this. But I'll exclude the gnolls and strix, though._
+
+* **Can I suggest a feature?**
+
+_Sure thing! But don't be surprised if I decline your suggestion. Feedbacks are preferred to me, though._
 
 * **All pawns from the factions are naked!**
 
@@ -34,7 +38,7 @@ _It's related to the Exiled for Humiliation scenario, since vanilla-vanilla Rimw
 
 * **How can I spawn pawns from other races?**
 
-_Use the scenario editor and change the faction to the correspondent race player faction. Alternatively, you can use the Pawnkind Race Diversification (which is now handled by the almighty Mlie) to settle the spawn chance of non-human pawns. I suggest the latter more.
+_Use the scenario editor and change the faction to the correspondent race player faction. Alternatively, you can use the Pawnkind Race Diversification (which is now handled by the almighty Mlie) to settle the spawn chance of non-human pawns. I suggest the latter more._
 
 * **Why? There are a lot of fantasy races out there. Why you decided to make this mod?**
 
