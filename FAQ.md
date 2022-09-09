@@ -14,7 +14,7 @@ _Like I said, they have their own story and traits, distinct from the Starfinder
 
 * **Will you add unique abilities for the races?**
 
-_Yes, I will add them, but I don't know how to start. Pretty much, I'll add new abilities to the anadi and kitsune (since they're shapeshifters) and a flying mechanic similar to the jump pack for the strix. But don't be expect to this to be added._ 
+_Yes, I will add them, but I don't know how to start. Pretty much, I'll add new abilities to the anadi and kitsune (since they're shapeshifters) and a flying mechanic similar to the jump pack for the strix. But don't expect for this to be added._ 
 
 * **What are the confirmed races, then?**
 
@@ -27,6 +27,10 @@ _Because they sound nicer, and are less generic than their former names. The aza
 * **Can I suggest a feature?**
 
 _Sure thing! But don't be surprised if I decline your suggestion. Feedbacks are preferred to me, though._
+
+* **Then can I create a patch or mod for this, though?**
+
+_Sure can! You don't even need to make it dependable to Pathfinder - Races for Rimworld._
 
 * **All pawns from the factions are naked!**
 
