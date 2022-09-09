@@ -10,7 +10,7 @@ _I'm planning to add the most known races from the first edition and all the anc
 
 * **But why the lashuntas and kasathas, then?**
 
-_Like I said, they have their own story and traits, distinct from the Starfinder ones, and are canon to the Pathfinder Universe (at least the lashuntas were covered in the Inner Sea Races book). But I'll use the information from the Pathfinder for basis for the content, so don't be mad at me._
+_Like I said, they have their own story and traits, distinct from the Starfinder ones, and are canon to the Pathfinder Universe (at least the lashuntas were covered in the Inner Sea Races book). But I'll use the information from the Starfinder for basis for the content, so don't be mad at me._
 
 * **Will you add unique abilities for the races?**
 
