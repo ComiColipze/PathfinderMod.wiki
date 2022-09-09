@@ -31,3 +31,11 @@ _Yes. Yes they are. I don't handle the apparel or weapons of Rimworld, and I'm n
 * **Why this mod need Vanilla Expanded Framework to work?**
 
 _It's related to the Exiled for Humiliation scenario, since vanilla-vanilla Rimworld does not have the feature to determine goodwill of a faction with the player. It would not work if you do not have it installed._
+
+* **How can I spawn pawns from other races?**
+
+_Use the scenario editor and change the faction to the correspondent race player faction. Alternatively, you can use the Pawnkind Race Diversification (which is now handled by the almighty Mlie) to settle the spawn chance of non-human pawns. I suggest the latter more.
+
+* **Why? There are a lot of fantasy races out there. Why you decided to make this mod?**
+
+_Because I like Pathfinder, and wanted to create something unique with its races, and distinct from other race mods. Not to compete with the Forgotten Realms mods, that's for sure! I love the Forgotten Realms universe, and in turn, the diversity of mods created by the Neronix17, SalmonToastie and other modders, but got pushed to Golarion's version of D&D since it has better kobolds (it's not the only thing that got my interest for Pathfinder)._
