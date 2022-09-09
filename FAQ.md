@@ -15,7 +15,7 @@ _Like I said, they have their own story and traits, distinct from the Starfinder
 
 * **What are the confirmed races, then?**
 
-_Check the mod's files, and go to the Pawn directory. There you will find most of the "confirmed" and finished races. But treat these "confirmed" ones with a pinch of salt; they may be abandoned in a couple of months.
+_Check the mod's files, and go to the Pawn directory. There you will find most of the "confirmed" and finished races. But treat these "confirmed" ones with a pinch of salt; they may be abandoned in a couple of months._
 
 * **Why the catfolk, fetchlings, lizardfolk, and ratfolk have different names?**
 
