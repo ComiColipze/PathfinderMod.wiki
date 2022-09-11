@@ -10,6 +10,6 @@ At the time of writing, Pathfinder - Races for Rimworld has the following featur
 * Racial variations of the player colony and tribal factions to play Crashlanded and Lost Tribe with race-specific pawns.
 * Four unique non-player and player factions of the dwarven kingdom, elven enclave, goblin union and orc war band.
 * Five new cultures of the Belkzen, Chaldiran, Goblin, Kyonan and Toraghan, all with their own name system for their deities, ideo names and other features.
-* A new dwarven-only scenario for you to lead a group of four dwarves in exiled for shaming the dwarven kingdom.
+* Two new race-specific scenarios: a dwarven group trying to settle down after being exiled for dishonoring their clan, and an elven couple returning to their former home after a disaster forcing them to leave.
 
 `NOTE: the contents presented from the mod are not mine and I do not claim ownership from it—this is a fan mod for my favorite war crime simulator. All features were based on Paizo's tabletop RPG, and any content from the mod are thus claimed by this company.`
