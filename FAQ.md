@@ -24,6 +24,9 @@ _Check the mod's files, and go to the Pawn directory. There you will find most o
 
 _Because they sound nicer, and are less generic than their former names. The azarketis (former gillmen) were also treated like this. But I'll exclude the gnolls and strix, though._
 
+* **Why you use race instead of ancestry?**
+
+_In the Second Edition, Paizo changed the name for its species to ancestry due to the history of the use of race in the past. In Rimworld, however, I'll keep using "race" for convenience._
 
 * **Can I play this mod in the 1.2 to A17 versions?**
 
