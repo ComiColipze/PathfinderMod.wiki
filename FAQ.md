@@ -2,7 +2,7 @@ This is the complete FAQ containing all the topics from the mod site, and some o
 
 * **Will you add all the races?**
 
-_By His flames, no! Pathfinder First Edition has a pretty extensive list of races to play, and I don't have time to add some of the obscure races from it, due to college and another project for the game. Have you heard about the yaddithians, eh?_
+_By His flames, no! Pathfinder First Edition has a pretty extensive list of races to play, and I don't have time to add some of the obscure races from it, due to college and a project for another game. Have you heard about the yaddithians, eh?_
 
 * **What races/ancestries will you add?**
 
