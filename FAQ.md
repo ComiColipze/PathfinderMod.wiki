@@ -22,7 +22,7 @@ _Check the mod's files, and go to the Pawn directory. There you will find most o
 
 * **Why the catfolk, fetchlings, lizardfolk, and ratfolk have different names?**
 
-_Because they sound nicer, and are less generic than their former names. The azarketis (former gillmen) were also treated like this. But I'll exclude the gnolls and strix, though._
+_Because they sound nicer, and are less generic than their former names. The azarketis (former gillmen) were also treated like this. But I'll exclude the gnolls and strix, though (they're called kholo and itarii, respectively)._
 
 * **Why you use race instead of ancestry?**
 
