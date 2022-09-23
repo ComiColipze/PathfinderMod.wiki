@@ -236,9 +236,9 @@ Here's all the available races from Pathfinder — Races for Rimworld. Each of t
 <li>Weaker attacks</li>
 <li>70% Body Size</li>
 <li>95% Health Scale</li>
+<li>Can live up to 120 years old</li>
 <li>20% manhunter damage chance</li>
 <li>2% chance to enter manhunter on tame fail</li>
-<li>Can live up to 120 years old</li>
 </ul>
 </td></tr>
 
@@ -246,19 +246,16 @@ Here's all the available races from Pathfinder — Races for Rimworld. Each of t
 <strong>Hobgoblins</strong>
 </td><td>
 
-![Captura de Tela (61)](https://user-images.githubusercontent.com/111925902/191879081-033fdf9c-b45d-4cfd-ad0b-de044950b093.png)
+![Captura de Tela (65)](https://user-images.githubusercontent.com/111925902/191981088-ecd50d7a-ebd6-47ab-8a79-470458567814.png)
 
 </td><td>
 <ul>
 <li>Natural psychopaths and undergrounders</li>
-<li>Can't spawn with Beautiful, Pretty traits</li>
+<li>Can't spawn with Beautiful and Pretty traits</li>
 <li><strong>25% to spawn with pyromaniac trait</strong></li>
-<li>5.0 c/s</li>
-<li>30% Flammability</li>
-<li>35 Mass</li>
+<li>4.8 c/s</li>
 <li>Can resist cold and heat up to 10 to 34 °C</li>
-<li>Yield less leather</li>
-<li>Has its own leather; more heat-resistant than human leather</li>
+<li>Has same leather as goblins</li>
 <li>75% Medical Tend Quality and Research Speed</li>
 <li>120% Hunger Rate Multiplier</li>
 <li>115% Melee Hit Chance and Pawn Shooting Accuracy</li>
@@ -270,3 +267,32 @@ Here's all the available races from Pathfinder — Races for Rimworld. Each of t
 <li>20% chance to enter manhunter on tame fail</li>
 </ul>
 </td></tr>
+
+<tr><td>
+<strong>Iruxis</strong>
+</td><td>
+
+![Captura de Tela (66)](https://user-images.githubusercontent.com/111925902/191981218-01e0be2c-e6d4-4272-a9e8-8ace1e9cacff.png)
+
+</td><td>
+<ul>
+<li>Natural cannibals psychopaths and undergrounders</li>
+<li>Can't spawn with Beautiful trait</li>
+<li>Zero relation modifier with ex-fiance and spouse; half relation modifier with the rest</li>
+<li>Custom names for parents, children, siblings, lovers, fiancés and spouses</li>
+<li>4.2 c/s</li>
+<li>Can resist cold and heat up to -10 to 36 °C</li>
+<li>75% Medical Tend Quality and Research Speed</li>
+<li>125% Hunger Rate Multiplier</li>
+<li>+0.10 Blunt Armor</li>
+<li>+0.25 Heat Armor</li>
+<li>+0.05 Sharp Armor</li>
+<li>Stronger attacks and powerful bite</li>
+<li>110% Body Size</li>
+<li>105% Health Scale</li>
+<li>Can live up to 120 years old</li>
+<li>Acquire adult backgrounds at 17 years old</li>
+<li>25% chance to enter manhunter on tame fail</li>
+</ul>
+</td></tr>
+
