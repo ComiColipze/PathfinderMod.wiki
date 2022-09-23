@@ -9,7 +9,7 @@ Here's all the available races from Pathfinder — Races for Rimworld. Each of t
 <tbody>
 
 <tr><td>
-<strong>Amurruns</strong>
+<h2><strong>Amurruns</strong></h2>
 </td><td>
 
 ![Captura de Tela (54)](https://user-images.githubusercontent.com/111925902/191874858-3f949c16-5391-449b-b021-8679c22064da.png)
@@ -28,7 +28,7 @@ Here's all the available races from Pathfinder — Races for Rimworld. Each of t
 </td></tr>
 
 <tr><td>
-<strong>Anadi</strong>
+<h2><strong>Anadi</strong></h2>
 </td><td>
 
 ![Captura de Tela (56)](https://user-images.githubusercontent.com/111925902/191876438-55ce5e41-bc72-42d2-80f5-2cc7d9c34737.png)
@@ -45,7 +45,7 @@ Here's all the available races from Pathfinder — Races for Rimworld. Each of t
 </td></tr>
 
 <tr><td>
-<strong>Dwarves</strong>
+<h2><strong>Dwarves</strong></h2>
 </td><td>
 
 ![Captura de Tela (57)](https://user-images.githubusercontent.com/111925902/191876729-c158a9fa-d994-4fcd-a21b-df1172aa497d.png)
@@ -69,7 +69,7 @@ Here's all the available races from Pathfinder — Races for Rimworld. Each of t
 </td></tr>
 
 <tr><td>
-<strong>Elves</strong>
+<h2><strong>Elves</strong></h2>
 </td><td>
 
 ![Captura de Tela (58)](https://user-images.githubusercontent.com/111925902/191877346-f4da51e0-2164-4ee7-8bdd-1c1f3434ea71.png)
@@ -99,7 +99,7 @@ Here's all the available races from Pathfinder — Races for Rimworld. Each of t
 </td></tr>
 
 <tr><td>
-<strong>Gnolls</strong>
+<h2><strong>Gnolls</strong></h2>
 </td><td>
 
 ![Captura de Tela (59)](https://user-images.githubusercontent.com/111925902/191877948-2b987f86-af62-4058-b3de-4f616cfbb678.png)
@@ -123,7 +123,7 @@ Here's all the available races from Pathfinder — Races for Rimworld. Each of t
 </td></tr>
 
 <tr><td>
-<strong>Gnomes</strong>
+<h2><strong>Gnomes</strong></h2>
 </td><td>
 
 ![Captura de Tela (60)](https://user-images.githubusercontent.com/111925902/191878641-69f4c68a-34eb-41cb-ae02-42ac15433245.png)
@@ -143,7 +143,7 @@ Here's all the available races from Pathfinder — Races for Rimworld. Each of t
 </td></tr>
 
 <tr><td>
-<strong>Goblins</strong>
+<h2><strong>Goblins</strong></h2>
 </td><td>
 
 ![Captura de Tela (61)](https://user-images.githubusercontent.com/111925902/191879081-033fdf9c-b45d-4cfd-ad0b-de044950b093.png)
@@ -173,7 +173,7 @@ Here's all the available races from Pathfinder — Races for Rimworld. Each of t
 </td></tr>
 
 <tr><td>
-<strong>Golomas</strong>
+<h2><strong>Golomas</strong></h2>
 </td><td>
 
 ![Captura de Tela (62)](https://user-images.githubusercontent.com/111925902/191971017-0fd1eb23-7b7c-4854-b18b-e518a3d615d0.png)
@@ -197,7 +197,7 @@ Here's all the available races from Pathfinder — Races for Rimworld. Each of t
 </td></tr>
 
 <tr><td>
-<strong>Gripplis</strong>
+<h2><strong>Gripplis</strong></h2>
 </td><td>
 
 ![Captura de Tela (63)](https://user-images.githubusercontent.com/111925902/191974759-530dc0b5-6e41-4ed2-91a1-99f0729164b0.png)
@@ -221,7 +221,7 @@ Here's all the available races from Pathfinder — Races for Rimworld. Each of t
 </td></tr>
 
 <tr><td>
-<strong>Halflings</strong>
+<h2><strong>Halflings</strong></h2>
 </td><td>
 
 ![Captura de Tela (64)](https://user-images.githubusercontent.com/111925902/191974800-0298257b-397c-4aca-8912-74373cf19bb2.png)
@@ -244,7 +244,7 @@ Here's all the available races from Pathfinder — Races for Rimworld. Each of t
 </td></tr>
 
 <tr><td>
-<strong>Hobgoblins</strong>
+<h2><strong>Hobgoblins</strong></h2>
 </td><td>
 
 ![Captura de Tela (65)](https://user-images.githubusercontent.com/111925902/191981088-ecd50d7a-ebd6-47ab-8a79-470458567814.png)
@@ -270,7 +270,7 @@ Here's all the available races from Pathfinder — Races for Rimworld. Each of t
 </td></tr>
 
 <tr><td>
-<strong>Iruxis</strong>
+<h2><strong>Iruxis</strong></h2>
 </td><td>
 
 ![Captura de Tela (66)](https://user-images.githubusercontent.com/111925902/191981218-01e0be2c-e6d4-4272-a9e8-8ace1e9cacff.png)
@@ -298,7 +298,7 @@ Here's all the available races from Pathfinder — Races for Rimworld. Each of t
 </td></tr>
 
 <tr><td>
-<strong>Kitsune</strong>
+<h2><strong>Kitsune</strong></h2>
 </td><td>
 
 ![Captura de Tela (67)](https://user-images.githubusercontent.com/111925902/191982894-b2b61c38-6d15-41ea-b6da-04f05a6f1d77.png)
@@ -320,7 +320,7 @@ Here's all the available races from Pathfinder — Races for Rimworld. Each of t
 </td></tr>
 
 <tr><td>
-<strong>Kobolds</strong>
+<h2><strong>Kobolds</strong></h2>
 </td><td>
 
 ![Captura de Tela (68)](https://user-images.githubusercontent.com/111925902/191984476-4e144b9c-7f65-4494-9bab-45e17a1f15be.png)
@@ -347,7 +347,7 @@ Here's all the available races from Pathfinder — Races for Rimworld. Each of t
 </td></tr>
 
 <tr><td>
-<strong>Orcs</strong>
+<h2><strong>Orcs</strong></h2>
 </td><td>
 
 ![Captura de Tela (69)](https://user-images.githubusercontent.com/111925902/191985474-13485082-2342-4011-ab71-f70a91e8f70d.png)
@@ -372,7 +372,7 @@ Here's all the available races from Pathfinder — Races for Rimworld. Each of t
 </td></tr>
 
 <tr><td>
-<strong>Tengus</strong>
+<h2><strong>Tengus</strong></h2>
 </td><td>
 
 ![Captura de Tela (70)](https://user-images.githubusercontent.com/111925902/191986795-4dcb4471-9364-4ef8-968f-cd56ffba95ed.png)
@@ -392,7 +392,7 @@ Here's all the available races from Pathfinder — Races for Rimworld. Each of t
 </td></tr>
 
 <tr><td>
-<strong>Ysoki</strong>
+<h2><strong>Ysoki</strong></h2>
 </td><td>
 
 ![Captura de Tela (71)](https://user-images.githubusercontent.com/111925902/191987610-008f9627-b9a0-468b-94fc-efe878c10013.png)
