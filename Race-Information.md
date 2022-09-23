@@ -115,6 +115,7 @@ Here's all the available races from Pathfinder — Races for Rimworld. Each of t
 <li>+0.10 Blunt Armor</li>
 <li>+0.05 Sharp Armor</li>
 <li>Weaker punches, but stronger bite</li>
+<li>Can Nuzzle colonists</li>
 <li>112% Body Size</li>
 <li>115% Health Scale</li>
 <li>30% chance to enter manhunter on tame fail</li>
@@ -296,3 +297,121 @@ Here's all the available races from Pathfinder — Races for Rimworld. Each of t
 </ul>
 </td></tr>
 
+<tr><td>
+<strong>Kitsune</strong>
+</td><td>
+
+![Captura de Tela (67)](https://user-images.githubusercontent.com/111925902/191982894-b2b61c38-6d15-41ea-b6da-04f05a6f1d77.png)
+
+</td><td>
+<ul>
+<li>Natural undergrounders</li>
+<li>Naturally nimble</li>
+<li>Can't spawn with Tough, Ugly and Staggeringly Ugly traits</li>
+<li>5.2 c/s</li>
+<li>Can resist cold and heat up to -10 to 26 °C</li>
+<li>70% Constructing, Mining and Smoothing speeds</li>
+<li>125% Psychic Sensitivity</li>
+<li>110% Negotiation Ability and Trade Price Improvement</li>
+<li>Weaker attacks, but strong bite; can Scratch enemies</li>
+<li>Can Nuzzle colonists</li>
+<li>Acquire adult backgrounds at 17 years old</li>
+</ul>
+</td></tr>
+
+<tr><td>
+<strong>Kobolds</strong>
+</td><td>
+
+![Captura de Tela (68)](https://user-images.githubusercontent.com/111925902/191984476-4e144b9c-7f65-4494-9bab-45e17a1f15be.png)
+
+</td><td>
+<ul>
+<li>Natural undergrounders</li>
+<li>Don't care about raw food, kibble, insect meat, slept on ground, shared bed and eat without table</li>
+<li>4.2 c/s</li>
+<li>35 Mass</li>
+<li>Yield less leather</li>
+<li>Can resist cold and heat up to 8 to 28 °C</li>
+<li>+0.10 Blunt Armor</li>
+<li>+0.25 Heat Armor</li>
+<li>+0.05 Sharp Armor</li>
+<li>120% Mining Speed and Global Work Speed</li>
+<li>Can Scratch enemies</li>
+<li>75% Body Size</li>
+<li>90% Health Scale</li>
+<li>Acquire adult backgrounds at 14 years old</li>
+<li>Can live up to 120 years old</li>
+<li>25% chance to enter manhunter on tame fail</li>
+</ul>
+</td></tr>
+
+<tr><td>
+<strong>Orcs</strong>
+</td><td>
+
+![Captura de Tela (69)](https://user-images.githubusercontent.com/111925902/191985474-13485082-2342-4011-ab71-f70a91e8f70d.png)
+
+</td><td>
+<ul>
+<li>Natural cannibals, psychopaths and undergrounders</li>
+<li>Can't spawn with Beautiful, Too Smart and Wimp traits</li>
+<li>65% to spawn men; 35% to spawn women</li>
+<li>4.4 c/s</li>
+<li>90 Mass</li>
+<li>Can resist cold and heat up to 6 to 30 °C</li>
+<li>90 Carrying Capacity/li>
+<li>70% Drug Synthesis, Medical Operation and Research Speeds</li>
+<li>120% Construction and Smelting Speeds</li>
+<li>Stronger attacks</li>
+<li>120% Body Size</li>
+<li>125% Health Scale</li>
+<li>Acquire adult backgrounds at 14 years old</li>
+<li>30% chance to enter manhunter on tame fail</li>
+</ul>
+</td></tr>
+
+<tr><td>
+<strong>Tengus</strong>
+</td><td>
+
+![Captura de Tela (70)](https://user-images.githubusercontent.com/111925902/191986795-4dcb4471-9364-4ef8-968f-cd56ffba95ed.png)
+
+</td><td>
+<ul>
+<li>Natural undergrounders</li>
+<li>Can't spawn with Tough trait</li>
+<li>Don't care about raw food, eat without table and slept on ground</li>
+<li>Can resist cold and heat up to 8 to 28 °C</li>
+<li>120% Negotiation Ability and Social Impact</li>
+<li>125% Global Learning Factor</li>
+<li>Weaker attacks</li>
+<li>95% Health Scale</li>
+<li>Acquire adult backgrounds at 17 years old</li>
+</ul>
+</td></tr>
+
+<tr><td>
+<strong>Ysoki</strong>
+</td><td>
+
+![Captura de Tela (71)](https://user-images.githubusercontent.com/111925902/191987610-008f9627-b9a0-468b-94fc-efe878c10013.png)
+
+</td><td>
+<ul>
+<li>Natural undergrounders</li>
+<li>Don't care about slept on ground</li>
+<li>Can't spawn with Sickly trait</li>
+<li>4.2 c/s</li>
+<li>35 Mass</li>
+<li>Can resist cold and heat up to 8 to 28 °C</li>
+<li>Yield less leather</li>
+<li>115% General Labor and Global Work Speeds</li>
+<li>110% Global Learning Factor</li>
+<li>Weaker attacks</li>
+<li>75% Body Size</li>
+<li>90% Health Scale</li>
+<li>Can live up to 50 years old</li>
+<li>Acquire adult backgrounds at 12 years old</li>
+</ul>
+</td></tr>
