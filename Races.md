@@ -26,7 +26,6 @@ Here's all the available races from Pathfinder — Races for Rimworld. Each of t
 <li>Can Scratch enemies</li>
 </ul>
 </td></tr>
-<tr>
 
 <tr><td>
 <strong>Anadi</strong>
@@ -40,14 +39,13 @@ Here's all the available races from Pathfinder — Races for Rimworld. Each of t
 <li>115% Psychic Sensitivity</li>
 <li>Natural 15% Melee Dodge Chance</li>
 <li>Natural 1% Pawn Trap Spring Chance</li>
-<li>Weak punches</li>
+<li>Weaker punches</li>
 <li>Can bite enemies and poison them with Anadi Venom, becoming more severe if not treated</li>
 </ul>
 </td></tr>
-<tr>
 
 <tr><td>
-<strong>Anadi</strong>
+<strong>Dwarves</strong>
 </td><td>
 
 ![Captura de Tela (57)](https://user-images.githubusercontent.com/111925902/191876729-c158a9fa-d994-4fcd-a21b-df1172aa497d.png)
@@ -64,6 +62,37 @@ Here's all the available races from Pathfinder — Races for Rimworld. Each of t
 <li>120% Mining Yield</li>
 <li>175% Toxic Sensitivity</li>
 <li>150% Immunity Gain Speed</li>
+<li>90% Body Size</li>
+<li>120% Health Scale</li>
 </ul>
 </td></tr>
-<tr>
+
+<tr><td>
+<strong>Elves</strong>
+</td><td>
+
+![Captura de Tela (58)](https://user-images.githubusercontent.com/111925902/191877346-f4da51e0-2164-4ee7-8bdd-1c1f3434ea71.png)
+
+</td><td>
+<ul>
+<li>Natural undergrounders</li>
+<li>5.4 c/s</li>
+<li>Can't spawn with Tough trait</li>
+<li>Can't spawn with Slowpoke traits</li>
+<li>Can't spawn with Ugly and Staggeringly Ugly traits</li>
+<li>+1000 Market Value price</li>
+<li>110% Flammability</li>
+<li>Yield less leather</li>
+<li>5 Royal Favor Value</li>
+<li>-25 Carrying Capacity</li>
+<li>120% Psychic Sensitivity</li>
+<li>70% Constructing, Mining and Smoothing speeds</li>
+<li>80% Eating Speed</li>
+<li>120% Global Learning Factor</li>
+<li>Weaker attacks</li>
+<li>105% Body Size</li>
+<li>90% Health Scale</li>
+<li>Acquire adult backgrounds at 110 years old</li>
+<li>Can live up to 600 years old</li>
+</ul>
+</td></tr>
