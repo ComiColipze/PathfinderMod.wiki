@@ -1,6 +1,6 @@
 # [Home](https://github.com/ComiColipze/PathfinderMod/wiki)
 
-* ## [Races](https://github.com/ComiColipze/PathfinderMod/wiki/Races)
+* ## [Race Information](https://github.com/ComiColipze/PathfinderMod/wiki/Race-Information)
     * [Amurruns](https://github.com/ComiColipze/PathfinderMod/wiki/Race-Information#amurruns)
     * [Anadis](https://github.com/ComiColipze/PathfinderMod/wiki/Race-Information#anadis)
     * [Dwarves](https://github.com/ComiColipze/PathfinderMod/wiki/Race-Information#dwarves)
