@@ -23,6 +23,24 @@ Here's all the available races from Pathfinder — Races for Rimworld. Each of t
 <li>Can Scratch enemies</li>
 <li>Acquire adult backgrounds at 17 years old</li>
 </ul>
+
+</td><td>
+<ul>
+<li>Menkorqouth</li>
+<li>Jynqe</li>
+<li>Kegyn</li>
+<li>Kouthauqhei</li>
+<li>Gourko</li>
+<li>Nerqaun</li>
+<li>Brounqynku</li>
+<li>Solrimye</li>
+<li>Uphamheh</li>
+<li>Emhe</li>
+<li>Ginyolsi</li>
+<li>Uphrimi</li>
+<li>Hara</li>
+<li>Murus</li>
+</ul>
 </td></tr>
 
 <tr><td>
@@ -39,6 +57,24 @@ Here's all the available races from Pathfinder — Races for Rimworld. Each of t
 <li>Weaker punches</li>
 <li>Can inflict Anadi Venom</li>
 <li>Acquire adult backgrounds at 15 years old</li>
+</ul>
+
+</td><td>
+<ul>
+<li>Baffeah</li>
+<li>Kaa</li>
+<li>Maracha</li>
+<li>Orvasa</li>
+<li>Badaakomah</li>
+<li>Cofosiba</li>
+<li>Dapufour</li>
+<li>Enniniiquah</li>
+<li>Gyasi</li>
+<li>Kufumadu</li>
+<li>Maniako</li>
+<li>Minkwah</li>
+<li>Nasoyeso</li>
+<li>Pinamon</li>
 </ul>
 </td></tr>
 
@@ -63,6 +99,24 @@ Here's all the available races from Pathfinder — Races for Rimworld. Each of t
 <li>90% Body Size</li>
 <li>120% Health Scale</li>
 <li>Can live up to 350 years old</li>
+</ul>
+
+</td><td>
+<ul>
+<li>Vokkird Dycrag</li>
+<li>Hud Strorag</li>
+<li>Grom Lecmack</li>
+<li>Hamug Nulgac</li>
+<li>Wiirsk Flaskbrow</li>
+<li>Stait Copperhorn</li>
+<li>Ersk Pyretoe</li>
+<li>Dre Drakestrike</li>
+<li>Hu Gravelspine</li>
+<li>Ingra Kocbras</li>
+<li>Ronwo Redbelly</li>
+<li>Thromn Husack</li>
+<li>Fuzo Rolgag</li>
+<li>Ade Sekmak</li>
 </ul>
 </td></tr>
 
@@ -94,7 +148,24 @@ Here's all the available races from Pathfinder — Races for Rimworld. Each of t
 <li>Acquire adult backgrounds at 110 years old</li>
 <li>Can live up to 600 years old</li>
 </ul>
-</td></tr>
+
+</td><td>
+<ul>
+<li>Inviclir Iohar</li>
+<li>Osmadiel Tar</li>
+<li>Sidriel Thim</li>
+<li>Ketha Eshir</li>
+<li>Fayinrer Woh</li>
+<li>Tadhiel Zovikon</li>
+<li>Eldrison Shadnannes</li>
+<li>Nuriel Aheen</li>
+<li>Salaelda Meel</li>
+<li>Aysannda Noli</li>
+<li>Apeyneal Thurdakem</li>
+<li>Praelda Verdasa</li>
+<li>Apsara Felvikar</li>
+<li>Cadral Thimrutlai</li>
+</ul>
 
 <tr><td>
 <h2><strong>Gnolls</strong></h2>
@@ -118,7 +189,24 @@ Here's all the available races from Pathfinder — Races for Rimworld. Each of t
 <li>115% Health Scale</li>
 <li>30% chance to enter manhunter on tame fail</li>
 </ul>
-</td></tr>
+
+</td><td>
+<ul>
+<li>Yellow-Oppossum On-Hope</li>
+<li>Plain-Mushroom</li>
+<li>Gray-Reindeer In-Mountain</li>
+<li>Cobra In-Valley</li>
+<li>Tooth</li>
+<li>Cunning-Heron Of-Cave</li>
+<li>Black-Horse Of-Tarpit</li>
+<li>Cunning-Bison</li>
+<li>Gold-Crow</li>
+<li>Crane</li>
+<li>Skull</li>
+<li>Silver-Komodo</li>
+<li>Willow On-Pit</li>
+<li>Clueless-Cottonwood In-Lagoon</li>
+</ul>
 
 <tr><td>
 <h2><strong>Gnomes</strong></h2>
@@ -138,7 +226,24 @@ Here's all the available races from Pathfinder — Races for Rimworld. Each of t
 <li>50% Body Size</li>
 <li>Can live up to 400 years old</li>
 </ul>
-</td></tr>
+
+</td><td>
+<ul>
+<li>Beadterfel Fiozlelpubs</li>
+<li>Rumdhels Most</li>
+<li>Burghsone Ipopplims</li>
+<li>Reekwopruott Qirliob</li>
+<li>Ziekuzzier Nioglidnack</li>
+<li>Gast Kan</li>
+<li>Etont Driet</li>
+<li>Mimie Mapswubblo</li>
+<li>Bina Natlepni</li>
+<li>Satina Alnolmusp</li>
+<li>Buna Zedruacog</li>
+<li>Pin Biopplolems</li>
+<li>Daja Urnfigieth</li>
+<li>Jada Vopneh</li>
+</ul>
 
 <tr><td>
 <h2><strong>Goblins</strong></h2>
@@ -168,7 +273,24 @@ Here's all the available races from Pathfinder — Races for Rimworld. Each of t
 <li>25% chance to enter manhunter on tame fail</li>
 <li><strong>Bigger heads</Strong></li>
 </ul>
-</td></tr>
+
+</td><td>
+<ul>
+<li>Bemzoabnoff</li>
+<li>Chinthirkas</li>
+<li>Wonzangboz</li>
+<li>Argoard</li>
+<li>Droag</li>
+<li>Choangbubblart</li>
+<li>Gooddingbu</li>
+<li>Vroh</li>
+<li>Verdulgums</li>
+<li>Yutrias</li>
+<li>Lomloums</li>
+<li>Yourkiateb</li>
+<li>Faknago</li>
+<li>Grukmockoa</li>
+</ul>
 
 <tr><td>
 <h2><strong>Golomas</strong></h2>
@@ -192,7 +314,24 @@ Here's all the available races from Pathfinder — Races for Rimworld. Each of t
 <li>105% Health Scale</li>
 <li>25% chance to enter manhunter on tame fail</li>
 </ul>
-</td></tr>
+
+</td><td>
+<ul>
+<li>Miruzo Teethbarbarian</li>
+<li>Kouzo</li>
+<li>Ibjikuul</li>
+<li>Midhaida</li>
+<li>Quouja</li>
+<li>Midhaka Hatepirate</li>
+<li>Lenzaq</li>
+<li>Salqaaki Ghostkomodo</li>
+<li>Chaaka</li>
+<li>Diissa Doomquasher</li>
+<li>Beseida Spitemonster</li>
+<li>Chuaki</li>
+<li>Garauja</li>
+<li>Ibjiako Beastsabre</li>
+</ul>
 
 <tr><td>
 <h2><strong>Gripplis</strong></h2>
@@ -216,7 +355,24 @@ Here's all the available races from Pathfinder — Races for Rimworld. Each of t
 <li>Acquire adult backgrounds at 14 years old</li>
 <li>20% chance to enter manhunter on tame fail</li>
 </ul>
-</td></tr>
+
+</td><td>
+<ul>
+<li>Zta'arbuops</li>
+<li>Keeksh</li>
+<li>Ztopri</li>
+<li>Darbliff</li>
+<li>Uunldiid</li>
+<li>Itiinno</li>
+<li>Koufgen</li>
+<li>Guubleeksh</li>
+<li>Aumpa</li>
+<li>Zolkeed</li>
+<li>Uokaldoo</li>
+<li>Iglourbu'u</li>
+<li>Zinnaa</li>
+<li>Blougroumpuo</li>
+</ul>
 
 <tr><td>
 <h2><strong>Halflings</strong></h2>
@@ -239,7 +395,24 @@ Here's all the available races from Pathfinder — Races for Rimworld. Each of t
 <li>20% manhunter damage chance</li>
 <li>2% chance to enter manhunter on tame fail</li>
 </ul>
-</td></tr>
+
+</td><td>
+<ul>
+<li>Tes Rockflath</li>
+<li>Cher Longgnor</li>
+<li>Cyron Hearthbough</li>
+<li>Wulf Longblun</li>
+<li>Fel Hugbolk</li>
+<li>Basovan Havenbliss</li>
+<li>Juren Earthwhirl</li>
+<li>Coita Bardglong</li>
+<li>Fulvana Wisevale</li>
+<li>Bentza Wisezund</li>
+<li>Beta Grandhelm</li>
+<li>Brita Ilnugrerd</li>
+<li>Ermaika Brightkug</li>
+<li>Ikusta Hugblirg</li>
+</ul>
 
 <tr><td>
 <h2><strong>Hobgoblins</strong></h2>
@@ -265,7 +438,24 @@ Here's all the available races from Pathfinder — Races for Rimworld. Each of t
 <li>Acquire adult backgrounds at 16 years old</li>
 <li>20% chance to enter manhunter on tame fail</li>
 </ul>
-</td></tr>
+
+</td><td>
+<ul>
+<li>Drekhirdeng</li>
+<li>Kralta</li>
+<li>Nun</li>
+<li>Big</li>
+<li>Avrut</li>
+<li>Grilbukhi</li>
+<li>Nukrivreng</li>
+<li>Zacma</li>
+<li>Insa/li>
+<li>Masnam</li>
+<li>Vuydu</li>
+<li>Phiygosdat</li>
+<li>Asgos</li>
+<li>Tingucmeh</li>
+</ul>
 
 <tr><td>
 <h2><strong>Iruxis</strong></h2>
