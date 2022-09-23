@@ -96,3 +96,73 @@ Here's all the available races from Pathfinder — Races for Rimworld. Each of t
 <li>Can live up to 600 years old</li>
 </ul>
 </td></tr>
+
+<tr><td>
+<strong>Gnolls</strong>
+</td><td>
+
+![Captura de Tela (59)](https://user-images.githubusercontent.com/111925902/191877948-2b987f86-af62-4058-b3de-4f616cfbb678.png)
+
+</td><td>
+<ul>
+<li>Natural cannibals, psychopaths and undergrounders</li>
+<li>Can't spawn with Beautiful and Wimp traits</li>
+<li>Can resist cold and heat up to 0 to 30 °C</li>
+<li>90 Carrying Capacity</li>
+<li>75% Plant Harvest Speed and Yield</li>
+<li>115% Animal Gather Speed and Yield</li>
+<li>+0.10 Blunt Armor</li>
+<li>+0.05 Sharp Armor</li>
+<li>Weaker punches, but stronger bite</li>
+<li>112% Body Size</li>
+<li>115% Health Scale</li>
+<li>30% chance to enter manhunter on tame fail</li>
+</ul>
+</td></tr>
+
+<tr><td>
+<strong>Gnomes</strong>
+</td><td>
+
+![Captura de Tela (60)](https://user-images.githubusercontent.com/111925902/191878641-69f4c68a-34eb-41cb-ae02-42ac15433245.png)
+
+</td><td>
+<ul>
+<li>Natural undergrounders</li>
+<li>4.0 c/s</li>
+<li>35 Mass</li>
+<li>Yield less leather</li>
+<li>120% Drug Cooking, Hacking <code>(REQUIRES IDEOLOGY)</code> and Research Speeds</li>
+<li>80% Rest Rate Multiplier</li>
+<li>Weaker attacks</li>
+<li>50% Body Size</li>
+<li>Can live up to 400 years old</li>
+</ul>
+</td></tr>
+
+<tr><td>
+<strong>Goblins</strong>
+</td><td>
+
+![Captura de Tela (61)](https://user-images.githubusercontent.com/111925902/191879081-033fdf9c-b45d-4cfd-ad0b-de044950b093.png)
+
+</td><td>
+<ul>
+<li>Natural cannibals, psychopaths and undergrounders</li>
+<li>Can't spawn with Beautiful, Pretty and Sickly traits</li>
+<li><strong>25% to spawn with pyromaniac trait</strong></li>
+<li>5.0 c/s</li>
+<li>30% Flammability</li>
+<li>35 Mass</li>
+<li>Can resist cold and heat up to 10 to 34 °C</li>
+<li>Yield less leather</li>
+<li>Has its own leather; more heat-resistant than human leather</li>
+<li>75% Medical Tend Quality and Research Speed</li>
+<li>90% Hunger Rate Multiplier</li>
+<li>Extremely weaker, but faster punches, and a stronger bite</li>
+<li>60% Body Size</li>
+<li>95% Health Scale</li>
+<li>25% chance to enter manhunter on tame fail</li>
+<li>Bigger heads</li>
+</ul>
+</td></tr>
