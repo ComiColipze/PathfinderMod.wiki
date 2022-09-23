@@ -449,7 +449,7 @@ Here's all the available races from Pathfinder — Races for Rimworld. Each of t
 <li>Grilbukhi</li>
 <li>Nukrivreng</li>
 <li>Zacma</li>
-<li>Insa/li>
+<li>Insa</li>
 <li>Masnam</li>
 <li>Vuydu</li>
 <li>Phiygosdat</li>
@@ -483,7 +483,24 @@ Here's all the available races from Pathfinder — Races for Rimworld. Each of t
 <li>Acquire adult backgrounds at 17 years old</li>
 <li>25% chance to enter manhunter on tame fail</li>
 </ul>
-</td></tr>
+
+</td><td>
+<ul>
+<li>Vadchusceand</li>
+<li>Ogrga</li>
+<li>Ulkoch</li>
+<li>Ithrikesj</li>
+<li>Og</li>
+<li>Erhir</li>
+<li>Uldassk</li>
+<li>Vad</li>
+<li>Jhathix</li>
+<li>Jharte</li>
+<li>Thretru</li>
+<li>Isth</li>
+<li>Duchuskesj</li>
+<li>Olgosj</li>
+</ul>
 
 <tr><td>
 <h2><strong>Kitsune</strong></h2>
@@ -505,7 +522,24 @@ Here's all the available races from Pathfinder — Races for Rimworld. Each of t
 <li>Can Nuzzle colonists</li>
 <li>Acquire adult backgrounds at 17 years old</li>
 </ul>
-</td></tr>
+
+</td><td>
+<ul>
+<li>Raidai Shilajin</li>
+<li>Naoki Yomiakuta</li>
+<li>Nobu-Lu Natahasu</li>
+<li>Hayochi Tetada-Lu</li>
+<li>Nidai "Kudu" Mijome</li>
+<li>Julu Tadatsuyu</li>
+<li>Totaru Jomimira</li>
+<li>Touo Nagedada</li>
+<li>Moyu Tsukaburi</li>
+<li>Karuse Raimidaji</li>
+<li>Mue Nichimie</li>
+<li>Naojou "Vichy" Topashiru</li>
+<li>Rote "Holly" Yudalokou</li>
+<li>Nimoki "Frisky" Yomuchijo</li>
+</ul>
 
 <tr><td>
 <h2><strong>Kobolds</strong></h2>
@@ -532,7 +566,24 @@ Here's all the available races from Pathfinder — Races for Rimworld. Each of t
 <li>Can live up to 120 years old</li>
 <li>25% chance to enter manhunter on tame fail</li>
 </ul>
-</td></tr>
+
+</td><td>
+<ul>
+<li>Zgallonzaag</li>
+<li>Jeegneetzij</li>
+<li>Aaghogzad</li>
+<li>Akzij</li>
+<li>Vreezze</li>
+<li>Urni</li>
+<li>Rigny</li>
+<li>Sisseeskaa</li>
+<li>Dursidko</li>
+<li>Ruzs</li>
+<li>Zaatruglo</li>
+<li>Uskrea</li>
+<li>Soskoozleen</li>
+<li>Peesgirel</li>
+</ul>
 
 <tr><td>
 <h2><strong>Orcs</strong></h2>
@@ -557,7 +608,24 @@ Here's all the available races from Pathfinder — Races for Rimworld. Each of t
 <li>Acquire adult backgrounds at 14 years old</li>
 <li>30% chance to enter manhunter on tame fail</li>
 </ul>
-</td></tr>
+
+</td><td>
+<ul>
+<li>Belrult Grozot</li>
+<li>Vredzu Cromas</li>
+<li>Vorgahm Akiehd</li>
+<li>Evkulkk Vhosek</li>
+<li>Esco Chahkuut</li>
+<li>Krorzolt Khem</li>
+<li>Trabzehm Mirmuk</li>
+<li>Mic Dhagit</li>
+<li>Gamihjuk Olsek</li>
+<li>Ildildun Dhenran</li>
+<li>Beg Buden</li>
+<li>Krulresgrit Chomar</li>
+<li>Duggaznag Groden</li>
+<li>Umo Mok</li>
+</ul>
 
 <tr><td>
 <h2><strong>Tengus</strong></h2>
@@ -577,8 +645,24 @@ Here's all the available races from Pathfinder — Races for Rimworld. Each of t
 <li>95% Health Scale</li>
 <li>Acquire adult backgrounds at 17 years old</li>
 </ul>
-</td></tr>
 
+</td><td>
+<ul>
+<li>Panck Orapan</li>
+<li>Roc Chugek</li>
+<li>Kraakra Chachit</li>
+<li>Kau Seser</li>
+<li>Sop Qeot</li>
+<li>Ujozuclu Chuzek</li>
+<li>Tan Atcmut</li>
+<li>Xigpi Krehal</li>
+<li>Panionil Prerren</li>
+<li>Ullovee Eqck</li>
+<li>Delxa Eqqok</li>
+<li>Vekren Etpan</li>
+<li>Tha Chuker</li>
+<li>Enklyaelyi Kroket</li>
+</ul>
 <tr><td>
 <h2><strong>Ysoki</strong></h2>
 </td><td>
@@ -602,4 +686,22 @@ Here's all the available races from Pathfinder — Races for Rimworld. Each of t
 <li>Can live up to 50 years old</li>
 <li>Acquire adult backgrounds at 12 years old</li>
 </ul>
-</td></tr>
+
+</td><td>
+<ul>
+<li>Imkak Morningwood</li>
+<li>Simdem Choimont</li>
+<li>Skorrihc Dreamdown</li>
+<li>Vedihl Kergarral</li>
+<li>Chit Stoneear</li>
+<li>Ikrog Bizeron</li>
+<li>Skohz Choimières</li>
+<li>Akuf Ironsnoutgazer</li>
+<li>Zhuks Fuserat</li>
+<li>Issor Meadowore</li>
+<li>Cippif Ratrat</li>
+<li>Utter Roquenne</li>
+<li>Ceth Bizefort</li>
+<li>Okush Bougainton</li>
+</ul>
+</td>
