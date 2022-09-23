@@ -2,7 +2,7 @@ Here's all the available races from Pathfinder — Races for Rimworld. Each of t
 
 <table>
 <thead>
-<tr><th align="left">Name</th><th align="left">Image</th><th align="left">Stats</th></tr>
+<tr><th align="left">Name</th><th align="left">Image</th><th align="left">Stats</th><th align="left">Name Examples</th></tr>
 </thead>
 <tbody>
 
