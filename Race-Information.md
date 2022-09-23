@@ -17,13 +17,13 @@ Here's all the available races from Pathfinder — Races for Rimworld. Each of t
 </td><td>
 <ul>
 <li>Natural undergrounders</li>
+<li>Naturally nimble</li>
 <li>5.2 c/s</li>
 <li>Can resist cold up to 0 °C</li>
 <li>120% Negotiation Ability</li>
 <li>120% Trade Price Improvement</li>
-<li>Natural 15% Melee Dodge Chance</li>
-<li>Natural 1% Pawn Trap Spring Chance</li>
 <li>Can Scratch enemies</li>
+<li>Acquire adult backgrounds at 17 years old</li>
 </ul>
 </td></tr>
 
@@ -35,12 +35,12 @@ Here's all the available races from Pathfinder — Races for Rimworld. Each of t
 
 </td><td>
 <ul>
+<li>Naturally nimble</li>
 <li>5.0 c/s</li>
 <li>115% Psychic Sensitivity</li>
-<li>Natural 15% Melee Dodge Chance</li>
-<li>Natural 1% Pawn Trap Spring Chance</li>
 <li>Weaker punches</li>
 <li>Can bite enemies and poison them with Anadi Venom, becoming more severe if not treated</li>
+<li>Acquire adult backgrounds at 15 years old</li>
 </ul>
 </td></tr>
 
@@ -53,17 +53,18 @@ Here's all the available races from Pathfinder — Races for Rimworld. Each of t
 </td><td>
 <ul>
 <li>Natural undergrounders</li>
-<li>4.2 c/s</li>
+<li>4.0 c/s</li>
 <li>Can't spawn with Sickly trait</li>
 <li>Can't spawn with Fast Walker and Jogger traits</li>
 <li>Can resist cold up to -48 °C</li>
 <li>90 Carrying Capacity</li>
 <li>220% Mining Speed</li>
 <li>120% Mining Yield</li>
-<li>175% Toxic Sensitivity</li>
+<li>50% Toxic Sensitivity</li>
 <li>150% Immunity Gain Speed</li>
 <li>90% Body Size</li>
 <li>120% Health Scale</li>
+<li>Can live up to 350 years old</li>
 </ul>
 </td></tr>
 
@@ -129,7 +130,7 @@ Here's all the available races from Pathfinder — Races for Rimworld. Each of t
 </td><td>
 <ul>
 <li>Natural undergrounders</li>
-<li>4.0 c/s</li>
+<li>4.2 c/s</li>
 <li>35 Mass</li>
 <li>Yield less leather</li>
 <li>120% Drug Cooking, Hacking <code>(REQUIRES IDEOLOGY)</code> and Research Speeds</li>
@@ -157,12 +158,115 @@ Here's all the available races from Pathfinder — Races for Rimworld. Each of t
 <li>Can resist cold and heat up to 10 to 34 °C</li>
 <li>Yield less leather</li>
 <li>Has its own leather; more heat-resistant than human leather</li>
+<li>150% Eating Speed</li>
 <li>75% Medical Tend Quality and Research Speed</li>
-<li>90% Hunger Rate Multiplier</li>
+<li>120% Hunger Rate Multiplier and Hunting Stealth<</li>
+<li>25% Food Poison Chance</li>
+<li>-0.08 Equip Delay</li>
 <li>Extremely weaker, but faster punches, and a stronger bite</li>
 <li>60% Body Size</li>
 <li>95% Health Scale</li>
 <li>25% chance to enter manhunter on tame fail</li>
-<li>Bigger heads</li>
+<li><strong>Bigger heads</Strong></li>
+</ul>
+</td></tr>
+
+<tr><td>
+<strong>Golomas</strong>
+</td><td>
+
+![Captura de Tela (62)](https://user-images.githubusercontent.com/111925902/191971017-0fd1eb23-7b7c-4854-b18b-e518a3d615d0.png)
+
+</td><td>
+<ul>
+<li>Natural undergrounders</li>
+<li>Can't spawn with Beautiful, Pretty and Sickly traits</li>
+<li>4.8 c/s</li>
+<li>Can resist cold and heat up to -18 to 28 °C</li>
+<li>Has its own leather; provides more protection than human leather</li>
+<li>115% Psychic Sensitivity</li>
+<li>75% Toxic Sensitivity</li>
+<li>+0.20 Blunt Armor</li>
+<li>+0.35 Heat Armor</li>
+<li>+0.15 Sharp Armor</li>
+<li>Can Scratch enemies</li>
+<li>105% Health Scale</li>
+<li>25% chance to enter manhunter on tame fail</li>
+</ul>
+</td></tr>
+
+<tr><td>
+<strong>Gripplis</strong>
+</td><td>
+
+![Captura de Tela (63)](https://user-images.githubusercontent.com/111925902/191974759-530dc0b5-6e41-4ed2-91a1-99f0729164b0.png)
+
+</td><td>
+<ul>
+<li>Natural undergrounders</li>
+<li>Can't spawn with Sickly traits</li>
+<li>Don't care about raw food, kibble, insect meat, soaking wet, colonist being banished and eating without table</li>
+<li>4.0 c/s</li>
+<li>Can resist cold and heat up to -18 to 28 °C</li>
+<li>Has its own leather; provides more protection than human leather</li>
+<li>140% Immunity Gain Speed</li>
+<li>75% Toxic Sensitivity</li>
+<li>Weaker attacks</li>
+<li>75% Body Size</li>
+<li>95% Health Scale</li>
+<li>Acquire adult backgrounds at 14 years old</li>
+<li>20% chance to enter manhunter on tame fail</li>
+</ul>
+</td></tr>
+
+<tr><td>
+<strong>Halflings</strong>
+</td><td>
+
+![Captura de Tela (64)](https://user-images.githubusercontent.com/111925902/191974800-0298257b-397c-4aca-8912-74373cf19bb2.png)
+
+</td><td>
+<ul>
+<li>Naturally nimble</li>
+<li>Can't spawn with Tough and Staggeringly Ugly traits</li>
+<li>4.0 c/s</li>
+<li>35 Mass</li>
+<li>Yield less leather</li>
+<li>120% Plant Work Speed and Gather Yield</li>
+<li>Weaker attacks</li>
+<li>70% Body Size</li>
+<li>95% Health Scale</li>
+<li>20% manhunter damage chance</li>
+<li>2% chance to enter manhunter on tame fail</li>
+<li>Can live up to 120 years old</li>
+</ul>
+</td></tr>
+
+<tr><td>
+<strong>Hobgoblins</strong>
+</td><td>
+
+![Captura de Tela (61)](https://user-images.githubusercontent.com/111925902/191879081-033fdf9c-b45d-4cfd-ad0b-de044950b093.png)
+
+</td><td>
+<ul>
+<li>Natural psychopaths and undergrounders</li>
+<li>Can't spawn with Beautiful, Pretty traits</li>
+<li><strong>25% to spawn with pyromaniac trait</strong></li>
+<li>5.0 c/s</li>
+<li>30% Flammability</li>
+<li>35 Mass</li>
+<li>Can resist cold and heat up to 10 to 34 °C</li>
+<li>Yield less leather</li>
+<li>Has its own leather; more heat-resistant than human leather</li>
+<li>75% Medical Tend Quality and Research Speed</li>
+<li>120% Hunger Rate Multiplier</li>
+<li>115% Melee Hit Chance and Pawn Shooting Accuracy</li>
+<li>-0.04 Equip Delay</li>
+<li>Weaker attacks</li>
+<li>105% Body Size</li>
+<li>105% Health Scale</li>
+<li>Acquire adult backgrounds at 16 years old</li>
+<li>20% chance to enter manhunter on tame fail</li>
 </ul>
 </td></tr>
