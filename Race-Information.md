@@ -28,7 +28,7 @@ Here's all the available races from Pathfinder — Races for Rimworld. Each of t
 </td></tr>
 
 <tr><td>
-<h2><strong>Anadi</strong></h2>
+<h2><strong>Anadis</strong></h2>
 </td><td>
 
 ![Captura de Tela (56)](https://user-images.githubusercontent.com/111925902/191876438-55ce5e41-bc72-42d2-80f5-2cc7d9c34737.png)
