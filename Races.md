@@ -17,7 +17,7 @@ Here's all the available races from Pathfinder — Races for Rimworld. Each of t
 </td><td>
 <ul>
 <li>Natural undergrounders</li>
-<li>Slightly faster than panthers</li>
+<li>5.2 c/s</li>
 <li>Can resist cold up to 0 °C</li>
 <li>120% Negotiation Ability</li>
 <li>120% Trade Price Improvement</li>
@@ -36,12 +36,34 @@ Here's all the available races from Pathfinder — Races for Rimworld. Each of t
 
 </td><td>
 <ul>
-<li>Same speed than panthers</li>
+<li>5.0 c/s</li>
 <li>115% Psychic Sensitivity</li>
 <li>Natural 15% Melee Dodge Chance</li>
 <li>Natural 1% Pawn Trap Spring Chance</li>
 <li>Weak punches</li>
 <li>Can bite enemies and poison them with Anadi Venom, becoming more severe if not treated</li>
+</ul>
+</td></tr>
+<tr>
+
+<tr><td>
+<strong>Anadi</strong>
+</td><td>
+
+![Captura de Tela (57)](https://user-images.githubusercontent.com/111925902/191876729-c158a9fa-d994-4fcd-a21b-df1172aa497d.png)
+
+</td><td>
+<ul>
+<li>Natural undergrounders</li>
+<li>4.2 c/s</li>
+<li>Can't spawn with Sickly trait</li>
+<li>Can't spawn with Fast Walker and Jogger traits</li>
+<li>Can resist cold up to -48 °C</li>
+<li>90 Carrying Capacity</li>
+<li>220% Mining Speed</li>
+<li>120% Mining Yield</li>
+<li>175% Toxic Sensitivity</li>
+<li>150% Immunity Gain Speed</li>
 </ul>
 </td></tr>
 <tr>
