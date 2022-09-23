@@ -37,7 +37,7 @@ Here's all the available races from Pathfinder — Races for Rimworld. Each of t
 <li>5.0 c/s</li>
 <li>115% Psychic Sensitivity</li>
 <li>Weaker punches</li>
-<li>Can bite enemies and poison them with Anadi Venom, becoming more severe if not treated</li>
+<li>Can inflict Anadi Venom</li>
 <li>Acquire adult backgrounds at 15 years old</li>
 </ul>
 </td></tr>
