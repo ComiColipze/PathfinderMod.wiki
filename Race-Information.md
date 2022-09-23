@@ -95,6 +95,7 @@ Here's all the available races from Pathfinder — Races for Rimworld. Each of t
 <li>220% Mining Speed</li>
 <li>120% Mining Yield</li>
 <li>50% Toxic Sensitivity</li>
+<li>115% General Labor Speed</li>
 <li>150% Immunity Gain Speed</li>
 <li>90% Body Size</li>
 <li>120% Health Scale</li>
@@ -678,7 +679,7 @@ Here's all the available races from Pathfinder — Races for Rimworld. Each of t
 <li>35 Mass</li>
 <li>Can resist cold and heat up to 8 to 28 °C</li>
 <li>Yield less leather</li>
-<li>115% General Labor and Global Work Speeds</li>
+<li>115% Global Work Speed</li>
 <li>110% Global Learning Factor</li>
 <li>Weaker attacks</li>
 <li>75% Body Size</li>
