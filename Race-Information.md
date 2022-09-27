@@ -79,6 +79,38 @@ Here's all the available races from Pathfinder — Races for Rimworld. Each of t
 </td></tr>
 
 <tr><td>
+<h2><strong>Drow</strong></h2>
+</td><td>
+
+
+</td><td>
+<ul>
+<li>Natural psychopaths and undergrounders</li>
+<li>5.4 c/s</li>
+<li>Can't spawn with Tough trait</li>
+<li>Can't spawn with Slowpoke traits</li>
+<li>Can't spawn with Ugly and Staggeringly Ugly traits</li>
+<li>Can resist cold and heat up to -12 to 26 °C</li>
+<li>+1000 Market Value price</li>
+<li>110% Flammability</li>
+<li>Yield less leather</li>
+<li>6 Royal Favor Value</li>
+<li>-30 Carrying Capacity</li>
+<li>150% Psychic Sensitivity</li>
+<li>80% Global Work and General Labor Speed</li>
+<li>125% Social Impact</li>
+<li>80% Eating Speed</li>
+<li>75% Toxic Sensitivity</li>
+<li>120% <code>(REQUIRES IDEOLOGY)</code> Supression Power</li>
+<li>120% Rest Rate Multiplier</li>
+<li>115% Global Learning Factor</li>
+<li>Weaker attacks</li>
+<li>90% Health Scale</li>
+<li>Acquire adult backgrounds at 110 years old</li>
+<li>Can live up to 600 years old</li>
+</ul>
+
+<tr><td>
 <h2><strong>Dwarves</strong></h2>
 </td><td>
 
@@ -89,7 +121,7 @@ Here's all the available races from Pathfinder — Races for Rimworld. Each of t
 <li>Natural undergrounders</li>
 <li>4.0 c/s</li>
 <li>Can't spawn with Sickly trait</li>
-<li>Can't spawn with Fast Walker and Jogger traits</li>
+<li>Can't spawn with Fast Walker, Jogger and Sickly traits</li>
 <li>Can resist cold up to -48 °C</li>
 <li>90 Carrying Capacity</li>
 <li>220% Mining Speed</li>
@@ -144,7 +176,6 @@ Here's all the available races from Pathfinder — Races for Rimworld. Each of t
 <li>80% Eating Speed</li>
 <li>120% Global Learning Factor</li>
 <li>Weaker attacks</li>
-<li>105% Body Size</li>
 <li>90% Health Scale</li>
 <li>Acquire adult backgrounds at 110 years old</li>
 <li>Can live up to 600 years old</li>
@@ -221,7 +252,7 @@ Here's all the available races from Pathfinder — Races for Rimworld. Each of t
 <li>4.2 c/s</li>
 <li>35 Mass</li>
 <li>Yield less leather</li>
-<li>120% Drug Cooking, Hacking <code>(REQUIRES IDEOLOGY)</code> and Research Speeds</li>
+<li>120% Drug Cooking, <code>(REQUIRES IDEOLOGY)</code> Hacking and Research Speeds</li>
 <li>80% Rest Rate Multiplier</li>
 <li>Weaker attacks</li>
 <li>50% Body Size</li>
