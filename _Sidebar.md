@@ -2,8 +2,8 @@
 
 * ## [Race Information](https://github.com/ComiColipze/PathfinderMod/wiki/Race-Information)
     * [Amurruns](https://github.com/ComiColipze/PathfinderMod/wiki/Race-Information#amurruns)
-    * [Drow](https://github.com/ComiColipze/PathfinderMod/wiki/Race-Information#drow)
     * [Anadis](https://github.com/ComiColipze/PathfinderMod/wiki/Race-Information#anadis)
+    * [Drow](https://github.com/ComiColipze/PathfinderMod/wiki/Race-Information#drow)
     * [Dwarves](https://github.com/ComiColipze/PathfinderMod/wiki/Race-Information#dwarves)
     * [Elves](https://github.com/ComiColipze/PathfinderMod/wiki/Race-Information#elves)
     * [Gnolls](https://github.com/ComiColipze/PathfinderMod/wiki/Race-Information#gnolls)
