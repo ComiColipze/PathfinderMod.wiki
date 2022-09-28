@@ -16,6 +16,7 @@ Here's all the available races from Pathfinder — Races for Rimworld. Each of t
 <ul>
 <li>Natural undergrounders</li>
 <li>Naturally nimble</li>
+<li>Don't care about raw food, eating without table and sleeping on ground</li>
 <li>5.2 c/s</li>
 <li>Can resist cold up to 0 °C</li>
 <li>120% Negotiation Ability</li>
@@ -615,7 +616,7 @@ Here's all the available races from Pathfinder — Races for Rimworld. Each of t
 </td><td>
 <ul>
 <li>Natural undergrounders</li>
-<li>Don't care about raw food, kibble, insect meat, slept on ground, shared bed and eat without table</li>
+<li>Don't care about raw food, kibble, insect meat, sleeping on ground, shared bed and eating without table</li>
 <li>4.2 c/s</li>
 <li>35 Mass</li>
 <li>Yield less leather</li>
@@ -704,7 +705,7 @@ Here's all the available races from Pathfinder — Races for Rimworld. Each of t
 <ul>
 <li>Natural undergrounders</li>
 <li>Can't spawn with Tough trait</li>
-<li>Don't care about raw food, eat without table and slept on ground</li>
+<li>Don't care about raw food, eat without table and sleeping on ground</li>
 <li>Can resist cold and heat up to 8 to 28 °C</li>
 <li>120% Negotiation Ability and Social Impact</li>
 <li>125% Global Learning Factor</li>
@@ -740,7 +741,7 @@ Here's all the available races from Pathfinder — Races for Rimworld. Each of t
 <ul>
 <li>Natural undergrounders</li>
 <li>Can't spawn with Sickly trait</li>
-<li>Don't care about slept on ground</li>
+<li>Don't care about sleeping on ground</li>
 <li>4.2 c/s</li>
 <li>35 Mass</li>
 <li>Can resist cold and heat up to 8 to 28 °C</li>
