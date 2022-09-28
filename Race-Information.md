@@ -111,6 +111,25 @@ Here's all the available races from Pathfinder — Races for Rimworld. Each of t
 <li>Can live up to 600 years old</li>
 </ul>
 
+</td><td>
+<ul>
+<li>Yigaenion Uildiencaet</li>
+<li>Khialmibnae Rainqie</li>
+<li>Griaziud Drekraexyit</li>
+<li>Tyirrai Iolmynvruit</li>
+<li>Griesh Anyih</li>
+<li>Thiern Qeisee</li>
+<li>Reysreyrc Fianqee</li>
+<li>Beiveinri Uildiencaet</li>
+<li>Seh Druilfyixrih</li>
+<li>Sohyeenshu Olvaes</li>
+<li>Thiafre Qeyrnadui</li>
+<li>Eilel Abneyrc</li>
+<li>Aimrolshunsei Yndiut</li>
+<li>Iahyekleelmyai Iakriokziuss</li>
+</ul>
+</td></tr>
+
 <tr><td>
 <h2><strong>Dwarves</strong></h2>
 </td><td>
