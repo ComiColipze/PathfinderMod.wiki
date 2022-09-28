@@ -90,6 +90,7 @@ Here's all the available races from Pathfinder — Races for Rimworld. Each of t
 <li>Can't spawn with Tough trait</li>
 <li>Can't spawn with Slowpoke traits</li>
 <li>Can't spawn with Ugly and Staggeringly Ugly traits</li>
+<li>65% to spawn women; 35% to spawn men</li>
 <li>Can resist cold and heat up to -12 to 26 °C</li>
 <li>+1000 Market Value price</li>
 <li>110% Flammability</li>
@@ -121,16 +122,18 @@ Here's all the available races from Pathfinder — Races for Rimworld. Each of t
 <li>Natural undergrounders</li>
 <li>4.0 c/s</li>
 <li>Can't spawn with Sickly trait</li>
-<li>Can't spawn with Fast Walker, Jogger and Sickly traits</li>
-<li>Can resist cold up to -48 °C</li>
+<li>Can't spawn with Fast Walker and Jogger traits</li>
+<li>Can resist cold and heat up to -48 to 28 °C</li>
+<li>Yields 10 more leather</li>
 <li>90 Carrying Capacity</li>
-<li>220% Mining Speed</li>
+<li>220% Mining ans Smoothing Speeds</li>
 <li>120% Mining Yield</li>
 <li>50% Toxic Sensitivity</li>
 <li>115% General Labor Speed</li>
 <li>150% Immunity Gain Speed</li>
 <li>90% Body Size</li>
 <li>120% Health Scale</li>
+<li>Acquire adult backgrounds at 27 years old</li>
 <li>Can live up to 350 years old</li>
 </ul>
 
@@ -174,6 +177,7 @@ Here's all the available races from Pathfinder — Races for Rimworld. Each of t
 <li>120% Psychic Sensitivity</li>
 <li>70% Constructing, Mining and Smoothing speeds</li>
 <li>80% Eating Speed</li>
+<li>120% Rest Rate Multiplier</li>
 <li>120% Global Learning Factor</li>
 <li>Weaker attacks</li>
 <li>90% Health Scale</li>
@@ -210,6 +214,7 @@ Here's all the available races from Pathfinder — Races for Rimworld. Each of t
 <li>Natural cannibals, psychopaths and undergrounders</li>
 <li>Can't spawn with Beautiful and Wimp traits</li>
 <li>Can resist cold and heat up to 0 to 30 °C</li>
+<li>Yields 15 more leather</li>
 <li>90 Carrying Capacity</li>
 <li>75% Plant Harvest Speed and Yield</li>
 <li>115% Animal Gather Speed and Yield</li>
@@ -252,10 +257,10 @@ Here's all the available races from Pathfinder — Races for Rimworld. Each of t
 <li>4.2 c/s</li>
 <li>35 Mass</li>
 <li>Yield less leather</li>
-<li>120% Drug Cooking, <code>(REQUIRES IDEOLOGY)</code> Hacking and Research Speeds</li>
+<li>120% Drug Cooking, Drug Synthesis, <code>(REQUIRES IDEOLOGY)</code> Hacking and Research Speeds</li>
 <li>80% Rest Rate Multiplier</li>
 <li>Weaker attacks</li>
-<li>50% Body Size</li>
+<li>60% Body Size</li>
 <li>Can live up to 400 years old</li>
 </ul>
 
@@ -286,22 +291,27 @@ Here's all the available races from Pathfinder — Races for Rimworld. Each of t
 </td><td>
 <ul>
 <li>Natural cannibals, psychopaths and undergrounders</li>
-<li>Can't spawn with Beautiful, Pretty and Sickly traits</li>
+<li>Can't spawn with Sickly trait</li>
+<li>Can't spawn with Beautiful and Pretty traits</li>
 <li><strong>25% to spawn with pyromaniac trait</strong></li>
 <li>5.0 c/s</li>
 <li>30% Flammability</li>
 <li>35 Mass</li>
+<li>-200 Market Value price</li>
 <li>Can resist cold and heat up to 10 to 34 °C</li>
 <li>Yield less leather</li>
 <li>Has its own leather; more heat-resistant than human leather</li>
 <li>150% Eating Speed</li>
-<li>75% Medical Tend Quality and Research Speed</li>
-<li>120% Hunger Rate Multiplier and Hunting Stealth<</li>
+<li>75% Research Speed</li>
+<li>120% Hunger Rate Multiplier</li>
+<li>120% Hunting Stealth</li>
 <li>25% Food Poison Chance</li>
 <li>-0.08 Equip Delay</li>
 <li>Extremely weaker, but faster punches, and a stronger bite</li>
 <li>60% Body Size</li>
 <li>95% Health Scale</li>
+<li>Acquire adult backgrounds at 7 years old</li>
+<li>Can live up to 50 years old</li>
 <li>25% chance to enter manhunter on tame fail</li>
 <li><strong>Bigger heads</Strong></li>
 </ul>
@@ -333,10 +343,10 @@ Here's all the available races from Pathfinder — Races for Rimworld. Each of t
 </td><td>
 <ul>
 <li>Natural undergrounders</li>
-<li>Can't spawn with Beautiful, Pretty and Sickly traits</li>
 <li>4.8 c/s</li>
 <li>Can resist cold and heat up to -18 to 28 °C</li>
 <li>Has its own leather; provides more protection than human leather</li>
+<li>Yields 10 less leather</li>
 <li>115% Psychic Sensitivity</li>
 <li>75% Toxic Sensitivity</li>
 <li>+0.20 Blunt Armor</li>
@@ -344,6 +354,7 @@ Here's all the available races from Pathfinder — Races for Rimworld. Each of t
 <li>+0.15 Sharp Armor</li>
 <li>Can Scratch enemies</li>
 <li>105% Health Scale</li>
+<li>20% Mental Break Threshold</li>
 <li>25% chance to enter manhunter on tame fail</li>
 </ul>
 
@@ -377,9 +388,8 @@ Here's all the available races from Pathfinder — Races for Rimworld. Each of t
 <li>Can't spawn with Sickly traits</li>
 <li>Don't care about raw food, kibble, insect meat, soaking wet, colonist being banished and eating without table</li>
 <li>4.0 c/s</li>
-<li>Can resist cold and heat up to -18 to 28 °C</li>
-<li>Has its own leather; provides more protection than human leather</li>
-<li>140% Immunity Gain Speed</li>
+<li>35 Mass</li>
+<li>120% Immunity Gain Speed</li>
 <li>75% Toxic Sensitivity</li>
 <li>Weaker attacks</li>
 <li>75% Body Size</li>
@@ -420,10 +430,11 @@ Here's all the available races from Pathfinder — Races for Rimworld. Each of t
 <li>35 Mass</li>
 <li>Yield less leather</li>
 <li>120% Plant Work Speed and Gather Yield</li>
+<li>60% Foraged Nutrition per Day</li>
 <li>Weaker attacks</li>
 <li>70% Body Size</li>
-<li>95% Health Scale</li>
-<li>Can live up to 120 years old</li>
+<li>90% Health Scale</li>
+<li>Can live up to 150 years old</li>
 <li>20% manhunter damage chance</li>
 <li>2% chance to enter manhunter on tame fail</li>
 </ul>
@@ -456,16 +467,16 @@ Here's all the available races from Pathfinder — Races for Rimworld. Each of t
 <ul>
 <li>Natural psychopaths and undergrounders</li>
 <li>Can't spawn with Beautiful and Pretty traits</li>
-<li><strong>25% to spawn with pyromaniac trait</strong></li>
 <li>4.8 c/s</li>
 <li>Can resist cold and heat up to 10 to 34 °C</li>
-<li>Has same leather as goblins</li>
-<li>75% Medical Tend Quality and Research Speed</li>
+<li>Yields same leather as goblins</li>
 <li>120% Hunger Rate Multiplier</li>
+<li>50% Food Poison Chance</li>
+<li>120% Hunting Stealth</li>
 <li>115% Melee Hit Chance and Pawn Shooting Accuracy</li>
 <li>-0.04 Equip Delay</li>
+<li>120% Eating Speed</li>
 <li>Weaker attacks</li>
-<li>105% Body Size</li>
 <li>105% Health Scale</li>
 <li>Acquire adult backgrounds at 16 years old</li>
 <li>20% chance to enter manhunter on tame fail</li>
@@ -544,11 +555,12 @@ Here's all the available races from Pathfinder — Races for Rimworld. Each of t
 <ul>
 <li>Natural undergrounders</li>
 <li>Naturally nimble</li>
-<li>Can't spawn with Tough, Ugly and Staggeringly Ugly traits</li>
+<li>Can't spawn with Tough trait</li>
+<li>Can't spawn with Ugly and Staggeringly Ugly traits</li>
 <li>5.2 c/s</li>
 <li>Can resist cold and heat up to -10 to 26 °C</li>
-<li>70% Constructing, Mining and Smoothing speeds</li>
-<li>125% Psychic Sensitivity</li>
+<li>80% Constructing, Mining and Smoothing speeds</li>
+<li>115% Psychic Sensitivity</li>
 <li>110% Negotiation Ability and Trade Price Improvement</li>
 <li>Weaker attacks, but strong bite; can Scratch enemies</li>
 <li>Can Nuzzle colonists</li>
@@ -592,7 +604,7 @@ Here's all the available races from Pathfinder — Races for Rimworld. Each of t
 <li>+0.05 Sharp Armor</li>
 <li>120% Mining Speed and Global Work Speed</li>
 <li>Can Scratch enemies</li>
-<li>75% Body Size</li>
+<li>70% Body Size</li>
 <li>90% Health Scale</li>
 <li>Acquire adult backgrounds at 14 years old</li>
 <li>Can live up to 120 years old</li>
@@ -632,8 +644,10 @@ Here's all the available races from Pathfinder — Races for Rimworld. Each of t
 <li>90 Mass</li>
 <li>Can resist cold and heat up to 6 to 30 °C</li>
 <li>90 Carrying Capacity/li>
-<li>70% Drug Synthesis, Medical Operation and Research Speeds</li>
+<li>Yields 10 more leather</li>
+<li>70% Drug Synthesis and Research Speeds</li>
 <li>120% Construction and Smelting Speeds</li>
+<li>75% Hunger Rate Multiplier</li>
 <li>Stronger attacks</li>
 <li>120% Body Size</li>
 <li>125% Health Scale</li>
@@ -704,8 +718,8 @@ Here's all the available races from Pathfinder — Races for Rimworld. Each of t
 </td><td>
 <ul>
 <li>Natural undergrounders</li>
-<li>Don't care about slept on ground</li>
 <li>Can't spawn with Sickly trait</li>
+<li>Don't care about slept on ground</li>
 <li>4.2 c/s</li>
 <li>35 Mass</li>
 <li>Can resist cold and heat up to 8 to 28 °C</li>
@@ -713,10 +727,10 @@ Here's all the available races from Pathfinder — Races for Rimworld. Each of t
 <li>115% Global Work Speed</li>
 <li>110% Global Learning Factor</li>
 <li>Weaker attacks</li>
-<li>75% Body Size</li>
+<li>70% Body Size</li>
 <li>90% Health Scale</li>
-<li>Can live up to 50 years old</li>
 <li>Acquire adult backgrounds at 12 years old</li>
+<li>Can live up to 50 years old</li>
 </ul>
 
 </td><td>
