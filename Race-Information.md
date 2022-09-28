@@ -20,6 +20,7 @@ Here's all the available races from Pathfinder — Races for Rimworld. Each of t
 <li>Can resist cold up to 0 °C</li>
 <li>120% Negotiation Ability</li>
 <li>120% Trade Price Improvement</li>
+<li>120% Hunting Stealth</li>
 <li>Can Scratch enemies</li>
 <li>Acquire adult backgrounds at 17 years old</li>
 </ul>
@@ -276,7 +277,8 @@ Here's all the available races from Pathfinder — Races for Rimworld. Each of t
 <li>4.2 c/s</li>
 <li>35 Mass</li>
 <li>Yield less leather</li>
-<li>120% Drug Cooking, Drug Synthesis, <code>(REQUIRES IDEOLOGY)</code> Hacking and Research Speeds</li>
+<li>120% Drug Cooking, Drug Synthesis, and Research Speed</li>
+<li><code>(REQUIRES IDEOLOGY)</code> 120% Hacking Speed</li>
 <li>80% Rest Rate Multiplier</li>
 <li>Weaker attacks</li>
 <li>60% Body Size</li>
@@ -323,7 +325,6 @@ Here's all the available races from Pathfinder — Races for Rimworld. Each of t
 <li>150% Eating Speed</li>
 <li>75% Research Speed</li>
 <li>120% Hunger Rate Multiplier</li>
-<li>120% Hunting Stealth</li>
 <li>25% Food Poison Chance</li>
 <li>-0.08 Equip Delay</li>
 <li>Extremely weaker, but faster punches, and a stronger bite</li>
