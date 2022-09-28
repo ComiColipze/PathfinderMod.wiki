@@ -451,6 +451,7 @@ Here's all the available races from Pathfinder — Races for Rimworld. Each of t
 <li>Yield less leather</li>
 <li>120% Plant Work Speed and Gather Yield</li>
 <li>60% Foraged Nutrition per Day</li>
+<li><code>(REQUIRES IDEOLOGY)</code> 120% Pruning Speed</li>
 <li>Weaker attacks</li>
 <li>70% Body Size</li>
 <li>90% Health Scale</li>
