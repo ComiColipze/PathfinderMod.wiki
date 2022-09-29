@@ -100,7 +100,7 @@ Here's all the available races from Pathfinder — Races for Rimworld. Each of t
 <li>6 Royal Favor Value</li>
 <li>-30 Carrying Capacity</li>
 <li>150% Psychic Sensitivity</li>
-<li>80% Global Work and General Labor Speed</li>
+<li>80% Global Work and General Labor Speeds</li>
 <li>125% Social Impact</li>
 <li>80% Eating Speed</li>
 <li>75% Toxic Sensitivity</li>
