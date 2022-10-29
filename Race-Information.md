@@ -2,7 +2,7 @@ Here's all the available races from Pathfinder — Races for Rimworld. Each of t
 
 <table>
 <thead>
-<tr><th align="left">Name</th><th align="left">Image</th><th align="left">Stats</th><th align="left">Name Examples</th></tr>
+<tr><th align="left">Name</th><th align="left">Image</th><th align="left">Stats</th></tr>
 </thead>
 <tbody>
 
@@ -26,23 +26,6 @@ Here's all the available races from Pathfinder — Races for Rimworld. Each of t
 <li>Acquire adult backgrounds at 17 years old</li>
 </ul>
 
-</td><td>
-<ul>
-<li>Menkorqouth</li>
-<li>Jynqe</li>
-<li>Kegyn</li>
-<li>Kouthauqhei</li>
-<li>Gourko</li>
-<li>Nerqaun</li>
-<li>Brounqynku</li>
-<li>Solrimye</li>
-<li>Uphamheh</li>
-<li>Emhe</li>
-<li>Ginyolsi</li>
-<li>Uphrimi</li>
-<li>Hara</li>
-<li>Murus</li>
-</ul>
 </td></tr>
 
 <tr><td>
