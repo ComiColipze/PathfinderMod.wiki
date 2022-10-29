@@ -1,7 +1,7 @@
 ![](https://i.imgur.com/nEx7DpZ.png)
 _Please note that this is my first mod I made, and it's not completely curated. So, expect lots of bugs, lots of balance issues, and lots of hideous English grammar. Feedback is very, very important for the betterment of the mod. Thank you for reading this. Now let's go for the booty!_
 
-`This mod's not yet updated to the 1.4 version. It will take a bit of time to update the content. So be patient. Thx u!`
+`This mod is now fully functional in 1.4! If you find any errors from the code, please submit the Hugslib log and explain the error in details. Thx u`
 
 Well hello, traveler! This is the main repository for the Pathfinder - Races for Rimworld mod. This mod adds some of the races from the two editions of the Pathfinder Roleplaying Game, their unique factions and cultures.
 
