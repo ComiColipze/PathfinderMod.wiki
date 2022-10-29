@@ -26,7 +26,7 @@ Here's all the available races from Pathfinder — Races for Rimworld. Each of t
 <li>Acquire adult backgrounds at 17 years old</li>
 </ul>
 
-</td></tr>
+</tr>
 
 <tr><td>
 <h2><strong>Anadis</strong></h2>
